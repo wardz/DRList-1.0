@@ -3,7 +3,9 @@
 
 A World of Warcraft library that contains (hopefully) the most up-to-date diminishing returns categorization. This is purely the diminishing return data itself with APIs to determine if a spellID has a diminishing return, if it diminishes in PvE and the category it diminishes in. You must keep track of actual DR timers yourself.
 
-This addon is a fork of [DRData-1.0](https://www.curseforge.com/wow/addons/drdata-1-0) by *Shadowed103*, which is no longer maintained. DRList is updated to seamlessly support all official World of Warcraft clients. *(Classic, TBC, Wrath, Cata, MoP, Retail)*
+This addon is a fork of [DRData-1.0](https://www.curseforge.com/wow/addons/drdata-1-0) by *Shadowed103*, which is no longer maintained. DRList is updated to seamlessly support all official World of Warcraft clients. *(Classic, TBC, Wrath, Cata, MoP, Retail)*  
+
+**EDIT 2026:** This lib is now mostly obsolete for Retail/Forever due to the new API changes and restrictions introduced in patch 12.0.0.
 
 ## Links
 
@@ -27,4 +29,4 @@ This addon is a fork of [DRData-1.0](https://www.curseforge.com/wow/addons/drdat
 
 #### License
 
-Copyright (C) 2025 Wardz | [MIT License](https://opensource.org/license/mit).
+Copyright (C) 2019-2026 Wardz | [MIT License](https://opensource.org/license/mit).
